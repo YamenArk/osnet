@@ -1,0 +1,1 @@
+export abstract class OsNetError extends Error {}

@@ -1,0 +1,138 @@
+{
+	"info": {
+		"_postman_id": "ac9fc061-7a75-45f6-93f6-b1994c1057ea",
+		"name": "OsNet",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "invoices",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices?type=&startDate=\"2025-9-1\"&endDate=\"2025-9-31\"",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": ""
+						},
+						{
+							"key": "startDate",
+							"value": "\"2025-9-1\""
+						},
+						{
+							"key": "endDate",
+							"value": "\"2025-9-31\""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Expense",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/expenses?type=8&startDate=\"2025-9-1\"&endDate=\"2025-9-30\"",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"expenses"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": "8"
+						},
+						{
+							"key": "startDate",
+							"value": "\"2025-9-1\""
+						},
+						{
+							"key": "endDate",
+							"value": "\"2025-9-30\""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Profit",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/profit?startDate=\"2025-9-1\"&endDate=\"2025-9-31\"",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"profit"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "startDate",
+							"value": "\"2025-9-1\""
+						},
+						{
+							"key": "endDate",
+							"value": "\"2025-9-31\""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"username\":\"Suhaib\",\r\n    \"password\":\"0986159291\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/users/auth",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"users",
+						"auth"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

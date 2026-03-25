@@ -1,0 +1,9 @@
+export enum InvoiceType {
+  NEW_SUB_WITH_CABLE = 1,
+  NEW_SUB_WITH_CABLE_ROUTER = 2,
+  MONTHLY_SUBSCRIPTION = 3,
+  ROUTER_SALE = 4,
+  TRANS_SALE = 5,
+  INTERNET_CABLE = 6,
+  OTHERS = 7
+}
